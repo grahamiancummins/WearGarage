@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Blue circular background -->
     <item
         android:width="48dp"
         android:height="48dp"
         android:gravity="center">
         <shape android:shape="oval">
-            <solid android:color="#FFFFFF" />
+            <solid android:color="#1565C0" />
         </shape>
     </item>
+
+    <!-- Garage house icon (24×24 viewport, same proportions as launcher icon) -->
     <item
         android:width="40dp"
         android:height="40dp"
@@ -16,12 +19,23 @@
         <vector
             android:width="24dp"
             android:height="24dp"
-            android:tint="#000000"
             android:viewportWidth="24"
             android:viewportHeight="24">
+
+            <!-- House silhouette -->
             <path
-                android:fillColor="#FF000000"
-                android:pathData="M17.6,11.48 L19.44,8.3a0.63,0.63 0,0 0,-1.09 -0.63l-1.88,3.24a11.43,11.43 0,0 0,-8.94 0L5.65,7.67a0.63,0.63 0,0 0,-1.09 0.63L6.4,11.48A10.81,10.81 0,0 0,1 20L23,20A10.81,10.81 0,0 0,17.6 11.48ZM7,17.25A1.25,1.25 0,1 1,8.25 16,1.25 1.25,0 0,1 7,17.25ZM17,17.25A1.25,1.25 0,1 1,18.25 16,1.25 1.25,0 0,1 17,17.25Z" />
+                android:fillColor="#FFFFFF"
+                android:pathData="M12,2 L20,8 L18,8 L18,22 L6,22 L6,8 L4,8 Z" />
+
+            <!-- Door panel lines -->
+            <path
+                android:fillColor="#00000000"
+                android:strokeColor="#1565C0"
+                android:strokeWidth="1.2"
+                android:strokeLineCap="square"
+                android:pathData="M6,12 L18,12 M6,15.5 L18,15.5 M6,19 L18,19" />
+
         </vector>
     </item>
+
 </layer-list>
